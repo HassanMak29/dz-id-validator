@@ -1,0 +1,65 @@
+{
+  "name": "dz-id-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency validators for Algerian identifiers: RC, NIF, NIS, national ID (NIN), +213 phone numbers and IBAN-DZ.",
+  "keywords": [
+    "algeria",
+    "dz",
+    "validator",
+    "validation",
+    "rc",
+    "registre-commerce",
+    "nif",
+    "nis",
+    "nin",
+    "iban",
+    "phone",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "HassanMak29",
+  "homepage": "https://github.com/HassanMak29/dz-id-validator#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HassanMak29/dz-id-validator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HassanMak29/dz-id-validator/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.ar.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.1.8",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
