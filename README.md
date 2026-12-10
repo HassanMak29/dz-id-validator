@@ -136,11 +136,14 @@ isValidWilayaCode(59); // false (Algeria has 58 wilayas)
 
 ## Development
 
+Contributing requires Node.js 22.12+ (the published package itself still supports Node 18).
+
 ```bash
 npm install
 npm run typecheck
 npm test
 npm run build
+npm run format        # Prettier, also enforced by the Husky pre-commit hook
 ```
 
 ## License

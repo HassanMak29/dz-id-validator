@@ -2,14 +2,7 @@
  * The kind of Algerian identifier a result describes.
  */
 export type IdType =
-  | "rc"
-  | "nif"
-  | "nis"
-  | "nin"
-  | "phone"
-  | "mobile"
-  | "landline"
-  | "iban";
+  "rc" | "nif" | "nis" | "nin" | "phone" | "mobile" | "landline" | "iban";
 
 /**
  * A single, machine-readable validation failure.
