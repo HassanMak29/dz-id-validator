@@ -1,6 +1,6 @@
 {
   "name": "dz-id-validator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency validators for Algerian identifiers: RC, NIF, NIS, national ID (NIN), +213 phone numbers and IBAN-DZ.",
   "keywords": [
     "algeria",
@@ -41,6 +41,7 @@
     "dist",
     "README.md",
     "README.ar.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "sideEffects": false,
